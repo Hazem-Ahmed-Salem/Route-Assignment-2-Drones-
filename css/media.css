@@ -1,0 +1,84 @@
+@media (width >= 640px) {
+  /* ... */
+}
+
+@media (width >= 768px) {
+  .card-wrapper {
+    width: 50%;
+  }
+  .products {
+    flex-flow: row wrap;
+  }
+  .product-card-wrapper {
+    width: 50%;
+  }
+  .callout {
+    flex-flow: row nowrap;
+  }
+  .footer-bottom {
+    flex-direction: row;
+  }
+}
+
+@media (width >= 1024px) {
+  .nav {
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo {
+    justify-content: flex-start;
+    padding-bottom: 0;
+    width: 30%;
+  }
+  .nav-links {
+    justify-content: flex-end;
+    width: 70%;
+  }
+  .hero {
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .hero-desc ul {
+    margin-top: 0px;
+  }
+  .card-wrapper {
+    width: 33.33333%;
+  }
+  .people {
+    width: 65%;
+  }
+  .overall-wrapper {
+    position: sticky;
+    width: 35%;
+  }
+  .reviews {
+    flex-flow: row nowrap;
+    align-items: flex-start;
+    column-gap: 10px;
+  }
+  .footer-top {
+    flex-flow: row nowrap;
+    align-items: flex-start;
+  }
+  .footer-brand {
+    width: 35%;
+  }
+  .footer-columns {
+    width: 65%;
+  }
+}
+
+@media (width >= 1280px) {
+  .container {
+    width: 85%;
+  }
+  .product-card-wrapper {
+    width: 25%;
+  }
+}
+
+@media (width >= 1536px) {
+  /* ... */
+}
